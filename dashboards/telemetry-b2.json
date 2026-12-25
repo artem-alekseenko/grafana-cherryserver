@@ -21,7 +21,7 @@
       {
         "type": "stat",
         "title": "Loki list requests (24h)",
-        "description": "The limit equals monitoring_alert_b2_list_requests_per_day in Ansible.",
+        "description": "B2 does not charge for these requests; watch the trend.",
         "datasource": {
           "type": "prometheus",
           "uid": "prometheus"
@@ -36,12 +36,8 @@
               "mode": "absolute",
               "steps": [
                 {
-                  "color": "green",
+                  "color": "text",
                   "value": null
-                },
-                {
-                  "color": "orange",
-                  "value": 8000
                 }
               ]
             },
@@ -435,7 +431,7 @@
       {
         "type": "timeseries",
         "title": "Loki failures per hour",
-        "description": "A long series of failures usually means that the B2 transaction cap is exceeded.",
+        "description": "A long series of failures means that B2 rejects requests. The Loki and Tempo logs show the reason.",
         "datasource": {
           "type": "prometheus",
           "uid": "prometheus"
