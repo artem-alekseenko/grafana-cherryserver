@@ -553,7 +553,7 @@
       {
         "type": "timeseries",
         "title": "HTTP requests except health checks",
-        "description": "The application does not count requests rejected by authentication or account-policy routes.",
+        "description": "Includes requests rejected by authentication or account policy. Before 25 December 2026, 16:00 UTC, those were not counted.",
         "datasource": {
           "type": "prometheus",
           "uid": "prometheus"
